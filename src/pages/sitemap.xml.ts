@@ -9,7 +9,7 @@ const pages = [
 const buildTime = new Date().toISOString();
 
 export const GET: APIRoute = ({ site }) => {
-  const base = site ?? new URL("https://argentista.vercel.app");
+  const base = site ?? new URL("https://argentista.website");
 
   const urls = pages
     .map(

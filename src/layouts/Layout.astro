@@ -22,7 +22,7 @@ const {
   noindex = false,
 } = Astro.props;
 
-const site = Astro.site ?? new URL("https://argentista.vercel.app");
+const site = Astro.site ?? new URL("https://argentista.website");
 const pageTitle =
   title === "ARGENTISTA" ? "ARGENTISTA" : `${title} | ARGENTISTA`;
 const canonical = new URL(Astro.url.pathname, site).href;

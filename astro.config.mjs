@@ -6,7 +6,7 @@ import vercel from "@astrojs/vercel";
 import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
-  site: "https://argentista.vercel.app",
+  site: "https://argentista.website",
   output: "server",
   integrations: [react()],
   adapter: vercel(),
