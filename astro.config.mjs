@@ -14,5 +14,7 @@ export default defineConfig({
     // @ts-ignore
     plugins: [tailwindcss()],
   },
-  prefetch: true,
+  prefetch: {
+    prefetchAll: true,
+  },
 });

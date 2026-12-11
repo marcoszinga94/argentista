@@ -3,7 +3,6 @@ import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 import SpeedInsights from "@vercel/speed-insights/astro";
 import Analytics from "@vercel/analytics/astro";
-import { ClientRouter } from "astro:transitions";
 import "../styles/global.css";
 
 export interface Props {
@@ -30,7 +29,7 @@ const socialImage = new URL(image, site).href;
 ---
 
 <!doctype html>
-<html lang="es-AR" transition:animate="none">
+<html lang="es-AR">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width" />
@@ -84,8 +83,6 @@ const socialImage = new URL(image, site).href;
     <SpeedInsights />
     <!-- Analytics -->
     <Analytics />
-    <!-- Client Router -->
-    <ClientRouter />
     <!-- Título de la página -->
     <title>{pageTitle}</title>
 
